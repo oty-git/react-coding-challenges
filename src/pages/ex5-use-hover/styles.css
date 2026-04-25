@@ -1,0 +1,59 @@
+.app {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 10px;
+}
+
+.hover-box {
+  padding: 40px;
+  border-radius: 12px;
+  background-color: #f0f4ff;
+  border: 2px solid #e0e0e0;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+  color: #333;
+}
+
+.hover-box p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hover-box.hovered {
+  background-color: #ebf4ff;
+  border-color: #667eea;
+  transform: scale(1.02);
+}
+
+.state-display {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #555;
+}
+
+.state-true {
+  color: #38a169;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.state-false {
+  color: #e53e3e;
+  font-weight: 600;
+  font-size: 16px;
+}

@@ -1,0 +1,65 @@
+.app {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 10px;
+}
+
+.toggle-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #667eea;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  align-self: flex-start;
+}
+
+.toggle-btn:hover {
+  background-color: #5a67d8;
+}
+
+.content-box {
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f0f4ff;
+  border-left: 4px solid #667eea;
+  color: #333;
+}
+
+.content-box p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.state-display {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #555;
+}
+
+.state-true {
+  color: #38a169;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.state-false {
+  color: #e53e3e;
+  font-weight: 600;
+  font-size: 16px;
+}
